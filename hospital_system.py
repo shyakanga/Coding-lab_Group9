@@ -6,6 +6,8 @@ import os
 import signal
 from datetime import datetime
 
+import utils.transport
+import utils.session
 # Configuration
 LOG_DIR = "active_logs"
 PID_FILE = "/tmp/hospital_system.pid"
